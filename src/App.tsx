@@ -10,6 +10,7 @@ import { Logo } from '@/components/Logo'
 import { SendSheet } from '@/components/SendSheet'
 import { ReceiveSheet } from '@/components/ReceiveSheet'
 import { HistoryList } from '@/components/HistoryList'
+import { Dashboard } from '@/components/Dashboard'
 import { useHistory, type HistoryItem } from '@/hooks/useHistory'
 import { useUsdcBalance } from '@/hooks/useUsdcBalance'
 import { ARC_NAME, USDC_DECIMALS } from '@/lib/arc'
@@ -140,6 +141,8 @@ export default function App() {
             <span className="display relative text-2xl font-bold sm:text-3xl">Receive</span>
           </button>
         </motion.section>
+
+        <Dashboard items={items} loading={history.isLoading} connected={isConnected} />
 
         <motion.section
           initial={{ opacity: 0, y: 16 }}

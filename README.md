@@ -1,6 +1,6 @@
 # Fluxora
 
-Fluxora is a payment app on Arc Testnet with two actions: Send USDC to any wallet address, and Receive USDC with a copyable address and QR code. It shows your real sent and received payment history, and supports light and dark mode.
+Fluxora is a payment app on Arc Testnet with two actions: Send USDC to any wallet address, and Receive USDC with a copyable address and QR code. It shows a payment dashboard (totals and a 7-day activity chart) and your real sent and received payment history, and supports light and dark mode.
 
 Built with [Arc Studio](https://studio.arc.io)
 
