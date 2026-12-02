@@ -24,3 +24,17 @@ Other scripts: `bun run check` (lint and typecheck).
 ### Environment variables
 
 - `VITE_WALLETCONNECT_PROJECT_ID`: your WalletConnect project ID from https://cloud.walletconnect.com. Required to enable WalletConnect; browser wallets work without it.add payment
+## How Fluxora Works
+
+### Send USDC
+Send USDC to any supported wallet address on Arc Testnet.
+
+### Receive USDC
+Receive payments using your wallet address or QR code.
+
+### Payment Activity
+Track sent and received transactions in one place.
+
+## Project Vision
+Making USDC payments simple, smooth, and accessible through Fluxora.
+- 
