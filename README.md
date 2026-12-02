@@ -23,4 +23,4 @@ Other scripts: `bun run check` (lint and typecheck).
 
 ### Environment variables
 
-- `VITE_WALLETCONNECT_PROJECT_ID`: your WalletConnect project ID from https://cloud.walletconnect.com. Required to enable WalletConnect; browser wallets work without it.
+- `VITE_WALLETCONNECT_PROJECT_ID`: your WalletConnect project ID from https://cloud.walletconnect.com. Required to enable WalletConnect; browser wallets work without it.add payment
